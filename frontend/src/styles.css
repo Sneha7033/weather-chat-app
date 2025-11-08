@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+
+body { 
+    margin: 0; 
+    font-family: Inter, Roboto, Arial, sans-serif; 
+    background: #f2f7fb; color: #1f2937; 
+}
+
+.container { 
+    max-width: 960px; 
+    margin: 24px auto; 
+    padding: 0 16px; 
+}

@@ -1,0 +1,35 @@
+<div class="weather-root">
+  <h2>Weather</h2>
+
+  <div class="controls">
+    <input
+      type="text"
+      [(ngModel)]="city"
+      placeholder="Enter city"
+    />
+    <button (click)="getWeather()">Get</button>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="error" class="error">
+    {{ error }}
+  </div>
+
+  <!-- Weather card -->
+  <div *ngIf="temperature !== undefined" class="card">
+    <div class="top">
+      <img
+        *ngIf="iconUrl"
+        [src]="iconUrl"
+        alt="Weather icon"
+      />
+      <div>
+        <h3>{{ city | titlecase }}</h3>
+        <p>{{ description | titlecase }}</p>
+      </div>
+    </div>
+
+    <p>🌡 Temperature: <strong>{{ temperature }} °C</strong></p>
+    <p>💨 Wind Speed: <strong>{{ windSpeed }} m/s</strong></p>
+  </div>
+</div>

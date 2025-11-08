@@ -1,0 +1,49 @@
+.weather-root { 
+    background:white; 
+    padding:16px; 
+    border-radius:10px; 
+    box-shadow:0 6px 18px rgba(2,6,23,0.06); 
+}
+
+.controls { 
+    display:flex; 
+    gap:8px; 
+    margin-bottom:12px; 
+}
+
+.controls input { 
+    flex:1; 
+    padding:8px 10px; 
+    border-radius:8px; 
+    border:1px solid #e6eef6; 
+}
+
+.controls button { 
+    padding:8px 12px; 
+    border-radius:8px; 
+    background:#0ea5a4; 
+    color:white; 
+    border:none; 
+}
+
+.card { 
+    margin-top:12px; 
+    background:#fafafa; 
+    padding:12px; 
+    border-radius:8px; 
+}
+
+.top { 
+    display:flex; 
+    gap:12px; 
+    align-items:center; 
+}
+
+.top img { 
+    width:64px; 
+    height:64px; 
+}
+.error { 
+    color:#b91c1c; 
+    margin-bottom:8px; 
+}

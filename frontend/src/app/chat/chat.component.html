@@ -1,0 +1,30 @@
+<div class="chat-root">
+  <h2>ChatGPT</h2>
+
+  <!-- Input area -->
+  <textarea
+    [(ngModel)]="prompt"
+    placeholder="Ask GPT something..."
+    rows="4"
+  ></textarea>
+
+  <div class="actions">
+    <button
+      (click)="send()"
+      [disabled]="loading"
+    >
+      {{ loading ? 'Thinking...' : 'Send' }}
+    </button>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="error" class="error">
+    {{ error }}
+  </div>
+
+  <!-- Response area -->
+  <div *ngIf="response" class="response">
+    <h4>Response</h4>
+    <pre>{{ response }}</pre>
+  </div>
+</div>

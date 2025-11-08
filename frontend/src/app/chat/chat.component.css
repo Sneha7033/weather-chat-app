@@ -1,0 +1,31 @@
+.chat-root textarea { 
+    width:100%; 
+    padding:10px; 
+    font-size:14px; 
+    border-radius:8px; 
+    border:1px solid #e6eef6; 
+}
+
+.actions { 
+    margin-top:8px; 
+}
+
+.actions button { 
+    padding:8px 12px; 
+    border-radius:8px; 
+    background:#0ea5a4; 
+    color:white; 
+    border:none; 
+}
+
+.response pre { 
+    white-space:pre-wrap; 
+    background:white; 
+    padding:12px; 
+    border-radius:8px; 
+    box-shadow:0 6px 18px rgba(2,6,23,0.04); 
+}
+
+.error { 
+    color:#b91c1c; 
+}

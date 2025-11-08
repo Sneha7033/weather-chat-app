@@ -1,0 +1,16 @@
+<nav class="nav">
+  <div class="brand">Weather & GPT</div>
+  <ul class="nav-links">
+    <li [class.active]="view === 'weather'">
+      <button (click)="view = 'weather'">Weather</button>
+    </li>
+    <li [class.active]="view === 'chat'">
+      <button (click)="view = 'chat'">ChatGPT</button>
+    </li>
+  </ul>
+</nav>
+
+<main class="container">
+  <app-weather *ngIf="view === 'weather'"></app-weather>
+  <app-chat *ngIf="view === 'chat'"></app-chat>
+</main>
